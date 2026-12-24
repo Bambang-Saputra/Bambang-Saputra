@@ -1,0 +1,15 @@
+[
+ { "name": "RAG Lamaran", "model": true, "app": true, "tools": ["Python", "LLMs", "FastAPI"] },
+ { "name": "ReefScan-ID", "model": true, "app": true, "tools": ["Python", "pandas", "PyTorch", "Transformers"] },
+ { "name": "ThinkPath", "model": true, "app": true, "tools": ["Python", "pandas", "LLMs", "React", "Next.js", "TypeScript", "Tailwind CSS"] },
+ { "name": "Dompy", "model": true, "app": true, "tools": ["Python", "pandas", "LLMs"] },
+ { "name": "HealthGuard", "model": true, "app": true, "tools": ["Python", "pandas", "scikit-learn", "FastAPI"] },
+ { "name": "HeartPace-LSTM", "model": true, "app": false, "tools": ["Python", "pandas", "PyTorch"] },
+ { "name": "Sundanese sentiment", "model": true, "app": false, "tools": ["Python", "pandas", "scikit-learn", "Transformers"] },
+ { "name": "IDX market regimes", "model": true, "app": false, "tools": ["Python", "scikit-learn"] },
+ { "name": "Blood Connect", "model": false, "app": true, "tools": ["React", "Next.js", "TypeScript", "Tailwind CSS"] },
+ { "name": "Life-Sim", "model": false, "app": true, "tools": ["Laravel", "Tailwind CSS"] },
+ { "name": "Life of Foods", "model": false, "app": true, "tools": ["Laravel"] },
+ { "name": "Camilan Roemah", "model": false, "app": true, "tools": ["React"] },
+ { "name": "My portfolio", "model": false, "app": true, "tools": ["React", "Next.js", "TypeScript", "Tailwind CSS"] }
+]

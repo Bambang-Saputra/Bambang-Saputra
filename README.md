@@ -1,43 +1,46 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/village-night.svg">
-  <img src="assets/village-day.svg" width="100%" alt="Pixel art of a small village with Bambang Saputra's name in the sky, a row of buildings along a street, and a field planted from his real contributions over the past year.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/room-night.svg">
+  <img src="assets/room-dusk.svg" width="100%" alt="Bambang Aranaya Saputra, AI Engineer and Web Developer. Pixel art of him coding at his desk above the hills of Bandung, with a guitar, a camera and a goose.">
 </picture>
 
-<h3 align="center">I work where the model meets the person using it.</h3>
+<h3 align="center">Hi, I'm Bambang 👋</h3>
 <p align="center">
-  <a href="https://bambangsaputra.vercel.app"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/bambang-aranaya-saputra-4a42b7325/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:bambangaranayas@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Email"></a>
+  AI engineer and web developer from Bandung, studying Computer Science at BINUS.<br>
+  <b>A model only matters once people can see it, use it, and understand what it did.</b>
+</p>
+<p align="center">
+  <a href="https://bambangsaputra.vercel.app"><img src="assets/btn-portfolio.svg" height="42" alt="Portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/bambang-aranaya-saputra-4a42b7325/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:bambangaranayas@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email"></a>
 </p>
 
+<h3 align="center">On my screen lately</h3>
 <table align="center">
   <tr>
-    <td width="260" align="center" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/school-night.svg"><img src="assets/school-day.svg" width="96" alt=""></picture><br>
+    <td width="282" align="center" valign="top">
+      <a href="https://github.com/Bambang-Saputra/rag-lamaran"><img src="assets/app-rag.svg" width="252" alt=""></a><br><br>
+      <b><a href="https://github.com/Bambang-Saputra/rag-lamaran">RAG Lamaran</a></b><br>
+      <sub>RUNS ON A LOCAL LLM</sub><br><br>
+      Drafts job application answers from my own documents and shows the source of each one.
+    </td>
+    <td width="282" align="center" valign="top">
+      <a href="https://gilbertowen.github.io/reefscan-id/"><img src="assets/app-reef.svg" width="252" alt=""></a><br><br>
+      <b><a href="https://gilbertowen.github.io/reefscan-id/">ReefScan-ID</a></b><br>
+      <sub>TEAM OF THREE · TRY IT LIVE</sub><br><br>
+      Upload your dive photos and see how healthy the reef is. Two models, running entirely in your browser.
+    </td>
+    <td width="282" align="center" valign="top">
+      <a href="https://github.com/FadhRach/ThinkPath"><img src="assets/app-think.svg" width="252" alt=""></a><br><br>
       <b><a href="https://github.com/FadhRach/ThinkPath">ThinkPath</a></b><br>
       <sub>GEMASTIK 2026 FINALIST</sub><br><br>
-      An integrity tool for lecturers that reads how the writing happened.
-    </td>
-    <td width="260" align="center" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/library-night.svg"><img src="assets/library-day.svg" width="96" alt=""></picture><br>
-      <b>Two papers</b><br>
-      <sub>PRESENTED AT ICORIS 2026</sub><br><br>
-      Sundanese sentiment analysis and IDX market regimes. I ran the experiments.
-    </td>
-    <td width="260" align="center" valign="top">
-      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/kitchen-night.svg"><img src="assets/kitchen-day.svg" width="96" alt=""></picture><br>
-      <b><a href="https://camilan-roemah.bambangaranayas.workers.dev">Camilan Roemah</a></b><br>
-      <sub>LIVE</sub><br><br>
-      An online store for my family's kitchen in Bandung. Designed and built solo.
+      Top 20 of 478 teams. Shows lecturers how an answer was written and leaves the verdict to them.
     </td>
   </tr>
 </table>
+<p align="center">Also two papers at ICORIS 2026: <a href="https://bambangsaputra.vercel.app/projects/sundanese-sentiment">Sundanese sentiment</a> and <a href="https://bambangsaputra.vercel.app/projects/idx-market-regime">stock market regimes</a>.</p>
 
-<p align="center">
-  <sub>BUILT WITH</sub><br>
-  <img src="assets/tech-python.svg" height="36" alt="Python" title="Python"> <img src="assets/tech-pandas.svg" height="36" alt="pandas" title="pandas"> <img src="assets/tech-jupyter.svg" height="36" alt="Jupyter" title="Jupyter">&nbsp;&nbsp;&nbsp;
-  <img src="assets/tech-laravel.svg" height="36" alt="Laravel" title="Laravel"> <img src="assets/tech-javascript.svg" height="36" alt="JavaScript" title="JavaScript"> <img src="assets/tech-tailwindcss.svg" height="36" alt="Tailwind CSS" title="Tailwind CSS"> <img src="assets/tech-fastapi.svg" height="36" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;&nbsp;
-  <img src="assets/tech-figma.svg" height="36" alt="Figma" title="Figma">
-</p>
+<p align="center"><img src="assets/lights.svg" width="100%" alt=""></p>
 
-<p align="center"><sub>Off the clock: manhwa, anime, a camera and a guitar. More projects in the pins below.</sub></p>
+<p align="center"><img src="assets/tools.svg" width="100%" alt="What I build with. 13 projects, solo and in teams, 5 of them with a model inside an app. Projects per tool: Python 8, pandas 6, LLMs 3, scikit-learn 3, PyTorch 2, Transformers 2, React 4, Tailwind CSS 4, Next.js 3, TypeScript 3, FastAPI 2, Laravel 2."></p>
+<p align="center"><img src="assets/shelf.svg" width="100%" alt="My GitHub contributions over the last twelve months as a bookcase: one book for every active day, taller when the day was busier."></p>
+<p align="center"><sub>Away from the keyboard: guitar, camera, manhwa and anime. The goose is here for moral support.</sub></p>
